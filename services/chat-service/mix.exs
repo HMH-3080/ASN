@@ -39,10 +39,10 @@ defmodule AsnChat.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:phoenix, "~> 1.8.16"},
+      {:phoenix, "~> 1.8.18"},
       {:phoenix_ecto, "~> 4.5"},
       {:ecto_sql, "~> 3.14"},
-      {:postgrex, "~> 0.22"},
+      {:postgrex, "~> 0.23"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 1.0"},
       {:jason, "~> 1.2"},
