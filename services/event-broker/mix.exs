@@ -26,7 +26,7 @@ defmodule AsnEventBroker.MixProject do
   defp deps do
     [
       {:ecto_sql, "~> 3.14"},
-      {:postgrex, "~> 0.22"},
+      {:postgrex, "~> 0.23"},
       {:jason, "~> 1.4"},
       {:plug, "~> 1.16"},
       {:bandit, "~> 1.14"},
